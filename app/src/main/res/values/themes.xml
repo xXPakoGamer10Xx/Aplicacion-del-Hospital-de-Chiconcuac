@@ -1,0 +1,12 @@
+<resources>
+
+    <style name="Theme.Hospital" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!-- Tema para SplashActivity sin barra de estado visible -->
+    <style name="Theme.Splash" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
